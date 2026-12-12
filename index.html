@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theo Tchoice</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body, html { height: 100%; width: 100%; }
+        .container {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .foto-fundo { position: absolute; inset: 0; }
+        .foto-fundo img { width: 100%; height: 100%; object-fit: cover; }
+        .conteudo { position: relative; z-index: 2; text-align: center; }
+        .botao-principal {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff6b6b, #feca57);
+            color: #000;
+            font-size: 22px;
+            font-weight: bold;
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+        }
+        .texto {
+            margin-top: 15px;
+            color: white;
+            font-size: 18px;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 8px 20px;
+            border-radius: 30px;
+        }
+        .botao-musica {
+            margin-top: 20px;
+            background: #fff;
+            color: #000;
+            padding: 10px 25px;
+            border-radius: 30px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="foto-fundo">
+            <img src="https://i.scdn.co/image/ab6761610000e5ebc370cef7349aadd7ab7e2f42" alt="Imagem de fundo">
+        </div>
+        <div class="conteudo">
+            <a href="https://cznull.github.io/vsbm" class="botao-principal">Entrar na Theo Tchoice</a>
+            <p class="texto">Clique para entrar! ✨</p>
+            <button class="botao-musica" onclick="document.getElementById('musica').play()">🎵 Ligar Música</button>
+        </div>
+    </div>
+    <audio id="musica" loop>
+        <source src="https://www.myinstants.com/media/sounds/enaldinho-16.mp3" type="audio/mpeg">
+    </audio>
+</body>
+</html>
